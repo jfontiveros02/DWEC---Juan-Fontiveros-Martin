@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape Room - Sala 2</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <main class="sala">
+        <h2>Sala 2: El salón</h2>
+        <p>La puerta tiene un panel de letras. Algunos objetos del salón esconden
+           una letra y el número de su posición. ¡Examínalos todos!</p>
+
+        <!-- Los botones de los objetos se generan desde JS con Array.from(map.keys()) -->
+        <div id="objetos" class="objetos"></div>
+
+        <h3>Pistas encontradas (<span id="contador">0</span>)</h3>
+        <div id="listaPistas"></div>
+
+        <button id="btnOrdenar">Ordenar letras</button>
+        <p id="palabraOrdenada"></p>
+
+        <label for="palabra">Palabra secreta:</label>
+        <input type="text" id="palabra" placeholder="?????">
+        <button id="btnAbrir">Abrir puerta</button>
+        <button id="btnReiniciar">Reiniciar sala</button>
+
+        <p id="mensaje" class="mensaje"></p>
+
+        <footer>Autor: Juan Fontiveros</footer>
+    </main>
+
+    <script src="js/sala2.js"></script>
+</body>
+</html>

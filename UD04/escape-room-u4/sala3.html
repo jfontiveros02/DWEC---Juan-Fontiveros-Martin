@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape Room - Sala 3</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <main class="sala">
+        <h2>Sala 3: La puerta principal</h2>
+        <p>La salida está bloqueada por varias cerraduras. Ábrelas todas para escapar.</p>
+
+        <p>Cerraduras abiertas: <span id="progreso"></span></p>
+
+        <!-- Las cerraduras se generan desde JS -->
+        <div id="cerraduras"></div>
+
+        <p id="mensaje" class="mensaje"></p>
+        <button id="btnReiniciar">Reiniciar sala</button>
+
+        <footer>Autor: Juan Fontiveros</footer>
+    </main>
+
+    <!-- type="module" para poder usar import -->
+    <script type="module" src="js/sala3.js"></script>
+</body>
+</html>

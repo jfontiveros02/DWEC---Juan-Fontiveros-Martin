@@ -140,3 +140,8 @@ btnAbrir.addEventListener("click", () => {
 });
 
 mostrarIntentos();
+
+// Permitir abrir el cofre pulsando Enter en el campo del código
+inputCod.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter") btnAbrir.click();
+});

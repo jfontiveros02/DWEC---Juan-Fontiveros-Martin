@@ -121,3 +121,8 @@ document.getElementById("btnAbrir").addEventListener("click", () => {
 document.getElementById("btnReiniciar").addEventListener("click", () => {
     window.location.reload();
 });
+
+// Permitir abrir la puerta pulsando Enter en el campo de la palabra
+inputPalabra.addEventListener("keydown", (evento) => {
+    if (evento.key === "Enter") document.getElementById("btnAbrir").click();
+});

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escape Room - ¡Libre!</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <main class="sala">
+        <h1>¡Has escapado!</h1>
+        <p>Superaste las tres salas de la mansión. Enhorabuena.</p>
+        <button id="btnVolver">Jugar otra vez</button>
+        <footer>Autor: Juan Fontiveros</footer>
+    </main>
+
+    <script>
+        if (sessionStorage.getItem("sala3") !== "superada") {
+            window.location.href = "index.html";
+        }
+        document.getElementById("btnVolver").addEventListener("click", () => {
+            sessionStorage.clear();
+            window.location.href = "index.html";
+        });
+    </script>
+</body>
+</html>
